@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PTF_ContentsFrozen>Contents frozen: {0} on the cold side</PTF_ContentsFrozen>
+  <PTF_ContentsRefrigerated>Contents refrigerated, spoiling slowly: {0} on the cold side</PTF_ContentsRefrigerated>
+  <PTF_ContentsUnrefrigerated>Contents not refrigerated, spoiling: {0} on the cold side</PTF_ContentsUnrefrigerated>
+  <PTF_ColdSideBlocked>The cold side is walled off: contents take the air around it</PTF_ColdSideBlocked>
+  <PTF_NeedsBothSidesFree>Needs open space on both sides, to stock it and to take from it</PTF_NeedsBothSidesFree>
+  <PTF_SettingsCategory>Pass-Through Freezer</PTF_SettingsCategory>
+  <PTF_HeatOnGrab>Taking something out lets a little heat through</PTF_HeatOnGrab>
+  <PTF_HeatOnGrabTip>Each time a colonist takes something out of a pass-through freezer, a little heat moves from the warmer room to the colder one, as when a fridge is opened. The more the two rooms differ, the more moves. Off: the freezer seals exactly like a wall.</PTF_HeatOnGrabTip>
+  <PTF_HeatStrength>Heat let through per grab: {0}</PTF_HeatStrength>
+  <PTF_HeatStrengthTip>100% is the normal amount. Higher makes the freezer room's coolers work harder when the freezer is used a lot.</PTF_HeatStrengthTip>
+  <PTF_HeatExample>At this strength, a 25-cell freezer 35 °C colder than the room beside it warms by about {0} °C each time something is taken out.</PTF_HeatExample>
+</LanguageData>

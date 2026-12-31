@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>PTF_FreezerHatch</defName>
+    <label>pass-through freezer</label>
+    <description>A freezer shelf built into a wall. Food inside stays as cold as the room on its cold side, so colonists can take frozen meals from the warm side without opening the freezer door. Needs no power, but a little cold escapes each time something is taken out.</description>
+    <graphicData>
+      <texPath>PassThroughFreezer/Buildings/PTF_FreezerHatch/PTF_FreezerHatch</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <passability>Impassable</passability>
+    <fillPercent>1</fillPercent>
+    <designationCategory>Furniture</designationCategory>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToBuild>1200</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Beauty>0</Beauty>
+    </statBases>
+    <researchPrerequisites>
+      <li>ComplexFurniture</li>
+    </researchPrerequisites>
+    <building>
+      <fixedStorageSettings>
+        <filter>
+          <categories>
+            <li>Foods</li>
+          </categories>
+        </filter>
+      </fixedStorageSettings>
+      <defaultStorageSettings>
+        <priority>Preferred</priority>
+        <filter>
+          <categories>
+            <li>FoodMeals</li>
+          </categories>
+        </filter>
+      </defaultStorageSettings>
+      <storageGroupTag>PTF_PassThroughFreezer</storageGroupTag>
+      <maxItemsInCell>3</maxItemsInCell>
+      <canPlaceOverWall>true</canPlaceOverWall>
+      <isAirtight>true</isAirtight>
+      <preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+      <ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+      <blueprintClass>Blueprint_Storage</blueprintClass>
+    </building>
+    <altitudeLayer>Building</altitudeLayer>
+    <blockWind>true</blockWind>
+    <blockLight>true</blockLight>
+    <holdsRoof>true</holdsRoof>
+    <coversFloor>true</coversFloor>
+    <castEdgeShadows>true</castEdgeShadows>
+    <staticSunShadowHeight>1.0</staticSunShadowHeight>
+    <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+    <comps>
+      <li Class="ATantalizedLionPassThroughFreezer.CompProperties_ColdSide" />
+    </comps>
+    <placeWorkers>
+      <li>ATantalizedLionPassThroughFreezer.PlaceWorker_ColdSide</li>
+    </placeWorkers>
+    <costList>
+      <Steel>60</Steel>
+    </costList>
+    <pathCost>0</pathCost>
+    <thingClass>Building_Storage</thingClass>
+    <surfaceType>Item</surfaceType>
+    <canOverlapZones>false</canOverlapZones>
+    <inspectorTabs>
+      <li>ITab_Storage</li>
+    </inspectorTabs>
+    <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+  </ThingDef>
+</Defs>

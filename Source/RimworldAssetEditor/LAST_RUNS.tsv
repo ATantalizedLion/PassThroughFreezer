@@ -1,0 +1,25 @@
+package	setup	hash	last_run	result	seconds
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: Better Architect Menu puts it with the fridges	1f22db7833d6	2026-12-31	met	1.5
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: Progression: Core gives it its own research	8e08f04b829b	2026-12-31	met	1.5
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: Progression: Furniture and Node Research place its research	f4718f193f87	2026-12-31	met	1.5
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: a hungry colonist in the serving room eats a meal from it	c28513c261b0	2026-12-31	met	3
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: a new one takes meals only, and can be linked	eab0524c5b6f	2026-12-31	met	0
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: a save and load keeps the meals and their cold	47926b82b257	2026-12-31	met	2
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: front and back, empty and with one to three stacks	3362dce71cb1	2026-12-31	met	5.1
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: in side walls, empty and with one to three stacks	8c685e2f629e	2026-12-31	met	3.6
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: it goes into a wall with open floor on both sides	2481d35907ab	2026-12-31	met	0.5
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: it insulates as well as the wall it replaces	68c42a45038a	2026-12-31	met	2.1
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: stocked and cold with LFS UI Rethemed	f87e20dac098	2026-12-31	met	4.1
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: stocked from the warm side, the meals take the freezer's cold	34b69c0350d4	2026-12-31	met	4.1
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: taking a meal out lets heat through (500%)	3eab87784511	2026-12-31	met	5.6
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: taking down a full one loses no food	3591d311d540	2026-12-31	met	1.5
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: the cook puts cooked meals in it	96b7772468cc	2026-12-31	met	2.6
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: the settings window and its defaults	e3c08ca32024	2026-12-31	met	2
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: the settings window with LFS UI Rethemed	0fde3f779573	2026-12-31	met	2.5
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: three stacks are drawn inside it, not over the wall	9458a26c37f4	2026-12-31	met	2.5
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: turned round, its cold side is the warm room and the meals rot	b8be9c63f229	2026-12-31	met	34.8
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: with Progression: Core its own research unlocks it	0296964a9844	2026-12-31	met	1.5
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: with heat on grab off, taking a meal out moves no heat	7dcfd9f7b9a9	2026-12-31	met	5.6
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: with its cold side walled off, meals take the warm room	507bde703f54	2026-12-31	met	1
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: without Better Architect Menu it stays in Furniture	074e90ca83de	2026-12-31	met	0.5
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: without Progression it stays on complex furniture	e53286f53dd0	2026-12-31	met	1.5

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Only with Progression: Core or Progression: Furniture (LoadFolders.xml). Laid out as Progression: Furniture's
+       own projects for single pieces (Ferny_Dresser, Ferny_EndTable): Main tab, Medieval, ClassicStart, beside them
+       in the tree. Its prerequisite is VE Tribals' furniture, as Progression's tables have it; with Progression:
+       Furniture, Patches/PTF_Progression.xml makes it Ferny_Tables, as the dresser's. -->
+  <ResearchProjectDef>
+    <defName>PTF_PassThroughFreezer</defName>
+    <label>Pass-through freezer</label>
+    <description>Build freezer shelves into a wall between a freezer and a dining room or kitchen, so colonists take frozen meals from the warm side without opening a door.</description>
+    <baseCost>300</baseCost>
+    <techLevel>Medieval</techLevel>
+    <researchViewX>27</researchViewX>
+    <researchViewY>8.50</researchViewY>
+    <prerequisites>
+      <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+    </prerequisites>
+    <tags>
+      <li>ClassicStart</li>
+    </tags>
+  </ResearchProjectDef>
+</Defs>

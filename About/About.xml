@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Pass-Through Freezer</name>
+  <author>ATantalizedLion</author>
+  <packageId>ATantalizedLion.PassThroughFreezer</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>A shop freezer shelf you build into a wall, between your freezer and a dining room, kitchen or shop. Whatever is stored in it keeps the temperature of the freezer side only, so meals stay frozen while colonists and guests take them from the warm side, without opening a door between them. Stock it from the freezer side or from the other: either works.
+
+Needs no power: the freezer room behind it does the cooling. Placed like a cooler, with the blue side towards the freezer. Holds three stacks: meals unless you choose other food in its Storage tab. Research: complex furniture (with Progression: Core or Progression: Furniture, a project of its own). Building it takes construction 4.
+
+Needs Harmony.</description>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+  </loadAfter>
+</ModMetaData>

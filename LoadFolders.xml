@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<loadFolders>
+  <v1.7>
+    <li>/</li>
+    <!-- Ferny's Progression mods split the game's broad research into a project per thing: the freezer gets its own,
+         instead of Complex furniture, when Progression: Core or Progression: Furniture is loaded. -->
+    <li IfModActive="ferny.progressioncore,ferny.progressionfurniture">Compat/Progression</li>
+  </v1.7>
+</loadFolders>

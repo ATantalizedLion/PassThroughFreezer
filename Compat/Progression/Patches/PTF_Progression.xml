@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Only with Progression: Core or Progression: Furniture (LoadFolders.xml): the freezer is researched on its own
+       (PTF_PassThroughFreezer) instead of with Complex furniture, as Progression: Furniture does the dresser. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="PTF_FreezerHatch"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="PTF_FreezerHatch"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>PTF_PassThroughFreezer</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="PTF_FreezerHatch"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>PTF_PassThroughFreezer</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <!-- With Progression: Furniture: after its tables, as its dresser and end table. -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Progression: Furniture</li>
+    </mods>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="PTF_PassThroughFreezer"]/prerequisites</xpath>
+      <value>
+        <prerequisites>
+          <li>Ferny_Tables</li>
+        </prerequisites>
+      </value>
+    </match>
+  </Operation>
+
+  <!-- With Node Research: in its Furniture group (there with Progression: Furniture), else in Production beside
+       Complex furniture. -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Node Research</li>
+    </mods>
+    <match Class="PatchOperationConditional">
+      <xpath>/Defs/BetterResearchMenu.ResearchClusterDef[defName="Ferny_CloudFurniture"]/seedMods</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/BetterResearchMenu.ResearchClusterDef[defName="Ferny_CloudFurniture"]/seedMods</xpath>
+        <value>
+          <li>atantalizedlion.passthroughfreezer</li>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationConditional">
+        <xpath>/Defs/BetterResearchMenu.ResearchClusterDef[defName="Ferny_CloudProduction"]/seedMods</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>/Defs/BetterResearchMenu.ResearchClusterDef[defName="Ferny_CloudProduction"]/seedMods</xpath>
+          <value>
+            <li>atantalizedlion.passthroughfreezer</li>
+          </value>
+        </match>
+      </nomatch>
+    </match>
+  </Operation>
+</Patch>
