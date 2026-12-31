@@ -6,19 +6,16 @@ A shop freezer shelf you build into the wall between your freezer and a dining r
 
 ## Features
 
-- Pass-through freezer: a one-cell storage shelf set into a wall, with sliding glass doors on the warm side and open to the freezer on the other. It holds three stacks, which you see on the shelf. Placed like a cooler: the blue side (the arrow on it) goes towards the freezer.
-- Its contents take the temperature of the freezer side only. In the game, food in a wall cell gets the average of the rooms around it, so a plain pass-through shelf between a freezer and a warm room sits at a few degrees above zero and rots; this one stays frozen.
-- It seals the wall like any wall: no air, heat or people pass through, so the warm room stays warm and the freezer stays cold.
-- The one exception: taking something out lets a little heat through, as opening a fridge does: the colder room warms a touch and the warmer one gives up that heat, more the further apart they are. A busy freezer works its coolers a bit harder. It can be turned down, up or off in the mod settings.
-- Stock it from either side, and take from it from either side. Colonists eat from it like from any shelf; animals don't help themselves.
-- It takes meals by default, so hay and kibble don't fill it up. Tick raw or other food in its Storage tab if you want it there. Freezers can be linked to share their settings.
-- No power of its own: the freezer room's coolers do the work. 60 steel, construction 4, after complex furniture (with Progression: Core or Progression: Furniture, a research project of its own, after their tables).
+- It holds three stacks, which you see on the shelf.
+- Its contents take the temperature of the freezer side only.
+- Taking something out lets a little heat through, as opening a fridge does. This can be turned down, up or off in the mod settings.
+- No power and cooling of its own.
+- 60 steel, construction 4.
 
 ## Requirements
 
 - RimWorld 1.7
 - [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077)
-- No DLC needed
 
 ## Compatibility
 
@@ -27,22 +24,10 @@ Safe to add to an existing save. Before removing it, deconstruct the freezers an
 - Better Architect Menu: the freezer is in Storage > Food, beside other mods' fridges.
 - Fridge mods (RimFridge, [sbz] Fridge, Simple Utilities: Fridge): no overlap; they cool their own contents with power, this one borrows a freezer room's cold.
 
-Load after: Harmony.
-
-## Settings
-
-Options > Mod settings > Pass-Through Freezer:
-
-- Taking something out lets a little heat through: on by default. Off, the freezer seals exactly like a wall.
-- Heat let through per grab: 10% to 500%, 100% by default. At 100%, a 25-cell freezer 35 °C colder than the room beside it warms by about 0.35 °C each time something is taken out.
-
 ## Known issues
 
-- It fills from your freezer stockpile only while its priority is higher. It starts at Preferred; a stockpile at Important or Critical keeps the food.
-- It takes the cold side's temperature, whatever that is: selected, it says whether its contents are frozen, refrigerated or neither.
 - Animals can't eat from it, and prisoners don't help themselves (wardens still bring them food from it).
 - Food in it isn't in range of an orbital trade beacon, as it isn't in a room. Move what you want to sell.
-- Fertilized eggs freeze in it, as in any freezer.
 
 ## For developers
 
