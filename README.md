@@ -57,7 +57,7 @@ Options > Mod settings > Pass-Through Freezer:
 
 This mod belongs to the community as much as to me. Bug reports and feature requests are very welcome, big or small: open an issue here or leave a comment on the Workshop page. An idea for how it should play is as welcome as a report of something broken.
 
-I make these mods with the help of AI tools, and I care about getting the details right.
+I make these mods with the help of AI tools.
 
 ---
 
