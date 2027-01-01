@@ -5,7 +5,9 @@ ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: Progression: Furniture 
 ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: a hungry colonist in the serving room eats a meal from it	c28513c261b0	2026-12-31	met	3
 ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: a new one takes meals only, and can be linked	eab0524c5b6f	2026-12-31	met	0
 ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: a save and load keeps the meals and their cold	47926b82b257	2026-12-31	met	2
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: front and back with meals full size and turned	22309af06d60	2026-12-31	met	4.1
 ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: front and back, empty and with one to three stacks	3362dce71cb1	2026-12-31	met	5.1
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: in side walls with meals full size and turned	ab438553bbd7	2026-12-31	met	3.6
 ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: in side walls, empty and with one to three stacks	8c685e2f629e	2026-12-31	met	3.6
 ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: it goes into a wall with open floor on both sides	2481d35907ab	2026-12-31	met	0.5
 ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: it insulates as well as the wall it replaces	68c42a45038a	2026-12-31	met	2.1
@@ -14,8 +16,8 @@ ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: stocked from the warm s
 ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: taking a meal out lets heat through (500%)	3eab87784511	2026-12-31	met	5.6
 ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: taking down a full one loses no food	3591d311d540	2026-12-31	met	1.5
 ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: the cook puts cooked meals in it	96b7772468cc	2026-12-31	met	2.6
-ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: the settings window and its defaults	e3c08ca32024	2026-12-31	met	2
-ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: the settings window with LFS UI Rethemed	0fde3f779573	2026-12-31	met	2.5
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: the settings window and its defaults	2130a4391e1e	2026-12-31	met	1.5
+ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: the settings window with LFS UI Rethemed	2ea7b166f8f0	2026-12-31	met	2
 ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: three stacks are drawn inside it, not over the wall	9458a26c37f4	2026-12-31	met	2.5
 ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: turned round, its cold side is the warm room and the meals rot	b8be9c63f229	2026-12-31	met	34.8
 ATantalizedLion.PassThroughFreezer	Pass-Through Freezer: with Progression: Core its own research unlocks it	0296964a9844	2026-12-31	met	1.5

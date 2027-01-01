@@ -19,7 +19,7 @@ namespace ATantalizedLionPassThroughFreezer
         public override string CompInspectStringExtra()
         {
             if (!parent.Spawned) return null;
-            if (!ColdSide.TryGetTemperature(parent, out var temperature)) return "PTF_ColdSideBlocked".Translate();
+            if (!ColdSide.TryGetTemperature(parent, out var temperature)) return "ATL_PTF_ColdSideBlocked".Translate();
             return ContentsKey(temperature).Translate(temperature.ToStringTemperature("F0"));
         }
 
@@ -32,8 +32,8 @@ namespace ATantalizedLionPassThroughFreezer
         public static string ContentsKey(float temperature)
         {
             var rotRate = GenTemperature.RotRateAtTemperature(Mathf.RoundToInt(temperature));
-            if (rotRate < 0.001f) return "PTF_ContentsFrozen";
-            return rotRate < 0.999f ? "PTF_ContentsRefrigerated" : "PTF_ContentsUnrefrigerated";
+            if (rotRate < 0.001f) return "ATL_PTF_ContentsFrozen";
+            return rotRate < 0.999f ? "ATL_PTF_ContentsRefrigerated" : "ATL_PTF_ContentsUnrefrigerated";
         }
     }
 }

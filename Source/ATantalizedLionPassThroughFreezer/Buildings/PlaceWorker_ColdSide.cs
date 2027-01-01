@@ -16,7 +16,7 @@ namespace ATantalizedLionPassThroughFreezer
             var cold = ColdSide.ColdCell(loc, rot);
             var serving = ColdSide.ServingCell(loc, rot);
             if (!cold.InBounds(map) || !serving.InBounds(map) || cold.Impassable(map) || serving.Impassable(map) || ImpassablePlanned(cold, map) || ImpassablePlanned(serving, map))
-                return "PTF_NeedsBothSidesFree".Translate();
+                return "ATL_PTF_NeedsBothSidesFree".Translate();
             return true;
         }
 
