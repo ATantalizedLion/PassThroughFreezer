@@ -12,10 +12,13 @@ namespace ATantalizedLionPassThroughFreezer
         public static void Prefix(SectionLayer_ThingsGeneral __instance, Thing t, out List<int> __state)
         {
             __state = StoredFoodDrawing.IsStoredInFreezer(t) ? StoredFoodDrawing.CountVertices(__instance) : null;
+            // In the wide freezer's rows each copy is one of it: printed with its single look, not the game's pile.
+            StoredFoodDrawing.PrintingSingle = __state != null && StoredFoodDrawing.InWideFreezer(t);
         }
 
         public static void Postfix(SectionLayer_ThingsGeneral __instance, Thing t, List<int> __state)
         {
+            StoredFoodDrawing.PrintingSingle = false;
             if (__state != null) StoredFoodDrawing.MoveOntoShelf(__instance, __state, t);
         }
     }

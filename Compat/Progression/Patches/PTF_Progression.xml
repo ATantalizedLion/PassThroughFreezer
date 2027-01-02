@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- Only with Progression: Core or Progression: Furniture (LoadFolders.xml): the freezer is researched on its own
+  <!-- Only with Progression: Core or Progression: Furniture (LoadFolders.xml): the freezers are researched on their own
        (PTF_PassThroughFreezer) instead of with Complex furniture, as Progression: Furniture does the dresser. -->
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="PTF_FreezerHatch"]/researchPrerequisites</xpath>
+    <xpath>/Defs/ThingDef[defName="PTF_FreezerHatch" or defName="PTF_TallFreezer" or defName="PTF_WideFreezer"]/researchPrerequisites</xpath>
     <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="PTF_FreezerHatch"]/researchPrerequisites</xpath>
+      <xpath>/Defs/ThingDef[defName="PTF_FreezerHatch" or defName="PTF_TallFreezer" or defName="PTF_WideFreezer"]/researchPrerequisites</xpath>
       <value>
         <researchPrerequisites Inherit="False">
           <li>PTF_PassThroughFreezer</li>
@@ -13,7 +13,7 @@
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="PTF_FreezerHatch"]</xpath>
+      <xpath>/Defs/ThingDef[defName="PTF_FreezerHatch" or defName="PTF_TallFreezer" or defName="PTF_WideFreezer"]</xpath>
       <value>
         <researchPrerequisites Inherit="False">
           <li>PTF_PassThroughFreezer</li>

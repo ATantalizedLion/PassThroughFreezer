@@ -7,7 +7,26 @@
   <ATL_PTF_NeedsBothSidesFree>Needs open space on both sides, to stock it and to take from it</ATL_PTF_NeedsBothSidesFree>
   <ATL_PTF_SettingsCategory>Pass-Through Freezer</ATL_PTF_SettingsCategory>
   <ATL_PTF_TurnedFood>Meals full size, turned on their side</ATL_PTF_TurnedFood>
-  <ATL_PTF_TurnedFoodTip>On: stored meals keep the size they have on the floor, turned a quarter turn, and only the part that fits the window shows. A third stack stands in front of the other two. Off: smaller meals standing on the shelf.</ATL_PTF_TurnedFoodTip>
+  <ATL_PTF_TurnedFoodTip>On: stored meals keep the size they have on the floor, turned a quarter turn, and only the part that fits the window shows. A third stack stands in front of the other two. Off: smaller meals standing on the shelf. Only the pass-through freezer: the tall pass-through freezer always stands its meals on its shelves.</ATL_PTF_TurnedFoodTip>
+  <ATL_PTF_SectionGeneral>General</ATL_PTF_SectionGeneral>
+  <ATL_PTF_SectionFreezer>Pass-through freezer</ATL_PTF_SectionFreezer>
+  <ATL_PTF_SectionTall>Tall pass-through freezer</ATL_PTF_SectionTall>
+  <ATL_PTF_SectionWide>Wide pass-through freezer</ATL_PTF_SectionWide>
+  <ATL_PTF_Preview>Preview</ATL_PTF_Preview>
+  <ATL_PTF_PreviewWarm>Warm side</ATL_PTF_PreviewWarm>
+  <ATL_PTF_PreviewCold>Cold side</ATL_PTF_PreviewCold>
+  <ATL_PTF_PreviewSide>Side wall</ATL_PTF_PreviewSide>
+  <ATL_PTF_PreviewNotBuilt>off</ATL_PTF_PreviewNotBuilt>
+  <ATL_PTF_FreezerEnabled>Pass-through freezer can be built</ATL_PTF_FreezerEnabled>
+  <ATL_PTF_FreezerEnabledTip>On: the pass-through freezer, shelves set into a wall behind a glass front, is in the build menu. Off: it isn't. Pass-through freezers already built keep working either way.</ATL_PTF_FreezerEnabledTip>
+  <ATL_PTF_TallEnabled>Tall pass-through freezer can be built</ATL_PTF_TallEnabled>
+  <ATL_PTF_TallEnabledTip>On: the tall pass-through freezer, a shop's glass-door freezer filling the whole wall cell, is in the build menu. Off: it isn't. Tall pass-through freezers already built keep working either way.</ATL_PTF_TallEnabledTip>
+  <ATL_PTF_WideEnabled>Wide pass-through freezer can be built</ATL_PTF_WideEnabled>
+  <ATL_PTF_WideEnabledTip>On: the wide pass-through freezer, two cells of wall with racks of food in rows behind three glass doors, is in the build menu. Off: it isn't. Wide pass-through freezers already built keep working either way.</ATL_PTF_WideEnabledTip>
+  <ATL_PTF_GlassTop>Tall pass-through freezers in side walls: glass top</ATL_PTF_GlassTop>
+  <ATL_PTF_GlassTopTip>On: a tall pass-through freezer in a wall running up and down is drawn with a glass top, so you look down on the food inside. Off: a closed top with a strip of glass doors on the warm side, like the pass-through freezer's.</ATL_PTF_GlassTopTip>
+  <ATL_PTF_FourStacks>Tall pass-through freezers hold four stacks</ATL_PTF_FourStacks>
+  <ATL_PTF_FourStacksTip>On: a tall pass-through freezer holds four stacks, two on each shelf. Off: three, as the pass-through freezer. Turning it off leaves a fourth stack where it is until it's taken out.</ATL_PTF_FourStacksTip>
   <ATL_PTF_HeatOnGrab>Taking something out lets a little heat through</ATL_PTF_HeatOnGrab>
   <ATL_PTF_HeatOnGrabTip>Each time a colonist takes something out of a pass-through freezer, a little heat moves from the warmer room to the colder one, as when a fridge is opened. The more the two rooms differ, the more moves. Off: the freezer seals exactly like a wall.</ATL_PTF_HeatOnGrabTip>
   <ATL_PTF_HeatStrength>Heat let through per grab: {0}</ATL_PTF_HeatStrength>

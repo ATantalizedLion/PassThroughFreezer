@@ -13,10 +13,14 @@ namespace ATantalizedLionPassThroughFreezer
 
         public override AcceptanceReport AllowsPlacing(BuildableDef checkingDef, IntVec3 loc, Rot4 rot, Map map, Thing thingToIgnore = null, Thing thing = null)
         {
-            var cold = ColdSide.ColdCell(loc, rot);
-            var serving = ColdSide.ServingCell(loc, rot);
-            if (!cold.InBounds(map) || !serving.InBounds(map) || cold.Impassable(map) || serving.Impassable(map) || ImpassablePlanned(cold, map) || ImpassablePlanned(serving, map))
-                return "ATL_PTF_NeedsBothSidesFree".Translate();
+            // Every cell of it (the wide one has two) needs room on both sides.
+            foreach (var cell in GenAdj.OccupiedRect(loc, rot, checkingDef.Size))
+            {
+                var cold = ColdSide.ColdCell(cell, rot);
+                var serving = ColdSide.ServingCell(cell, rot);
+                if (!cold.InBounds(map) || !serving.InBounds(map) || cold.Impassable(map) || serving.Impassable(map) || ImpassablePlanned(cold, map) || ImpassablePlanned(serving, map))
+                    return "ATL_PTF_NeedsBothSidesFree".Translate();
+            }
             return true;
         }
 
@@ -32,10 +36,16 @@ namespace ATantalizedLionPassThroughFreezer
         public override void DrawGhost(ThingDef def, IntVec3 center, Rot4 rot, Color ghostCol, Thing thing = null)
         {
             var map = Find.CurrentMap;
+            var colds = new System.Collections.Generic.List<IntVec3>();
+            var servings = new System.Collections.Generic.List<IntVec3>();
+            foreach (var cell in GenAdj.OccupiedRect(center, rot, def.Size))
+            {
+                colds.Add(ColdSide.ColdCell(cell, rot));
+                servings.Add(ColdSide.ServingCell(cell, rot));
+            }
             var cold = ColdSide.ColdCell(center, rot);
-            var serving = ColdSide.ServingCell(center, rot);
-            GenDraw.DrawFieldEdges(new System.Collections.Generic.List<IntVec3> { cold }, GenTemperature.ColorSpotCold);
-            GenDraw.DrawFieldEdges(new System.Collections.Generic.List<IntVec3> { serving }, ServingSpot);
+            GenDraw.DrawFieldEdges(colds, GenTemperature.ColorSpotCold);
+            GenDraw.DrawFieldEdges(servings, ServingSpot);
             if (map == null || !cold.InBounds(map)) return;
             var room = cold.GetRoom(map);
             if (room != null && !room.UsesOutdoorTemperature) GenDraw.DrawFieldEdges(room.Cells.ToList(), GenTemperature.ColorRoomCold);

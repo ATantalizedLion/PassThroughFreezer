@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Better Architect Menu sorts the game's buildings into sub-categories by patches of its own and has none for this
-     mod, so the freezer would sit in its tab's "Other" row. This puts it in Storage > Food, where the menu puts other
+     mod, so the freezers would sit in its tab's "Other" row. This puts them in Storage > Food, where the menu puts other
      mods' fridges. Only with Better Architect Menu active; [LFS] UI Rethemed - Architect follows its sorting. -->
 <Patch>
   <Operation Class="PatchOperationFindMod">
@@ -8,13 +8,13 @@
       <li>Better Architect Menu</li>
     </mods>
     <match Class="PatchOperationConditional">
-      <xpath>Defs/ThingDef[defName="PTF_FreezerHatch"]/designationCategory</xpath>
+      <xpath>Defs/ThingDef[defName="PTF_FreezerHatch" or defName="PTF_TallFreezer" or defName="PTF_WideFreezer"]/designationCategory</xpath>
       <match Class="PatchOperationReplace">
-        <xpath>Defs/ThingDef[defName="PTF_FreezerHatch"]/designationCategory</xpath>
+        <xpath>Defs/ThingDef[defName="PTF_FreezerHatch" or defName="PTF_TallFreezer" or defName="PTF_WideFreezer"]/designationCategory</xpath>
         <value><designationCategory>Ferny_FoodStorage</designationCategory></value>
       </match>
       <nomatch Class="PatchOperationAdd">
-        <xpath>Defs/ThingDef[defName="PTF_FreezerHatch"]</xpath>
+        <xpath>Defs/ThingDef[defName="PTF_FreezerHatch" or defName="PTF_TallFreezer" or defName="PTF_WideFreezer"]</xpath>
         <value><designationCategory>Ferny_FoodStorage</designationCategory></value>
       </nomatch>
     </match>
